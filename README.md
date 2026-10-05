@@ -1,6 +1,6 @@
 ## Viko
 
-I'm an IT Developement student with a passion for everything awesome.
+IT Development Intern
 
 ---
 
