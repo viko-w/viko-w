@@ -1,15 +1,22 @@
 ## Viko
 
-IT Development Intern
+IT Development Intern. Favorite language is C++, as you might see from my project
 
 ---
 
 ### Current projects:
-- Game developement in C++ using Vulkan
-- Program that generates documents based on dynamic JSON data
+
+- **[Cedis](https://github.com/viko-w/Cedis):** 2D top-down game in C++ using OpenGL
+- **[apine](https://github.com/viko-w/apine):** API client in React
+
+### On hiatus:
+
+- **[CRF](https://github.com/BiggieBranose/Chronica-Regna-Fractorum):** Game developement in C++ using Vulkan
+- **Ravn:** Program that generates conlang dictionaries based on dynamic JSON data
 
 ### Former projects:
-- Created a website for visualisation of game statistics: [**smx2.573.no**](https://smx2.573.no)\
+
+- Created a website for visualisation of game statistics \
   	Shows statistics for game **StepManiaX**
 - Created a telemetry API in C++ using Victoria Metrics
 
